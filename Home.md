@@ -4,6 +4,10 @@ Der Aquarium-Wächter **verbindet GHL ProfiLux 4 in wenigen Minuten mit Home Ass
 ohne YAML und ohne eigene Sensoren: alle Werte automatisch in HA, Überwachung von Pumpen, Sonden, KH-Director und Dosierern – und ein
 **Alarm aufs Handy, der auch nachts im Stumm-Modus klingelt**.
 
+**Aktiv gepflegt:** Ich betreue selbst Aquarien mit ProfiLux und nutze das Add-on dort
+jeden Tag. Solange das so ist, wird es weiterentwickelt und gepflegt – mit Updates,
+Fehlerkorrekturen und Anpassungen an neue Firmware.
+
 ## Los geht's
 
 | Ich will … | Seite |
