@@ -11,6 +11,7 @@
 - [[Telegram-Befehle und Shelly]]
 
 **Für Bastler**
+- [[Fertige Automationen]]
 - [[Entitäten und Automationen]]
 - [[Add-on-Optionen]]
 

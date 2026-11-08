@@ -13,6 +13,7 @@ Home Assistant, Überwachung von Pumpen, Sonden, KH-Director und Dosierern – u
 | festlegen, was überwacht wird | [[Dashboard und Einstellungen]] |
 | meine Steckdosenleisten richtig zuordnen | [[Steckdosenleisten]] |
 | wissen, was der Wächter kann und was nicht | [[Was wird ausgelesen]] |
+| wissen, welche Automationen es gibt und welche sinnvoll sind | [[Fertige Automationen]] |
 | **eigene Automationen, Karten und Skripte bauen** | [[Entitäten und Automationen]] |
 | alle Optionen des Add-ons nachschlagen | [[Add-on-Optionen]] |
 | Werte per Telegram-Befehl abfragen, Shellys überwachen | [[Telegram-Befehle und Shelly]] |
