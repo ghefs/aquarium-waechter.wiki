@@ -1,5 +1,3 @@
-# Add-on-Optionen
-
 Einstellbar unter *Einstellungen → Add-ons → Aquarium-Wächter → Konfiguration*.
 Optionale Felder erscheinen nach Klick auf **„Nicht verwendete optionale
 Konfigurationsoptionen anzeigen“**; alles auf einmal geht über *⋮ → Als YAML bearbeiten*.

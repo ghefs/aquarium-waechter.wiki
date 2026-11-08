@@ -1,5 +1,3 @@
-# Dashboard und Einstellungen
-
 Das Add-on erzeugt das Dashboard **Aquarium** mit zwei Seiten je ProfiLux:
 
 | Seite | Inhalt |

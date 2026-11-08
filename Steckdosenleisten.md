@@ -1,5 +1,3 @@
-# Steckdosenleisten
-
 Die GHL-API verrät nicht, welche Steckdose auf welcher Leiste sitzt – sie zählt die
 Steckdosen einfach über alle Leisten durch. Deshalb wählt man die Leisten einmal aus:
 Dashboard → Einstellungsseite → **Steckdosenleisten** → **Leiste 1**, **Leiste 2** …

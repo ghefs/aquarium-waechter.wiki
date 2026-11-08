@@ -1,5 +1,3 @@
-# Installation
-
 # Voraussetzungen
 
 1. **GHL-API am ProfiLux einschalten** – in GHL Connect unter *System → GHL API*

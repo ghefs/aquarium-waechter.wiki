@@ -1,5 +1,3 @@
-# Aquarium-Wächter – Wiki
-
 ### 🐠 Bring dein Aquarium auf das nächste Level.
 
 Der Aquarium-Wächter ist ein Home-Assistant-Add-on für **GHL ProfiLux 4**: alle Werte in

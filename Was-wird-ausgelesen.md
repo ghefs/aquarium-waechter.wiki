@@ -1,5 +1,3 @@
-# Was wird ausgelesen
-
 Der Wächter fragt beim Start ab, was der ProfiLux hat, und legt nur das an.
 Alles mit **Lesezugriff** – der Wächter schaltet nie etwas.
 

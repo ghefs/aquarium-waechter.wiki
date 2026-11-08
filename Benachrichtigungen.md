@@ -1,5 +1,3 @@
-# Benachrichtigungen
-
 Zwei Wege, beliebig kombinierbar:
 
 | | Push an die HA-App | Telegram |

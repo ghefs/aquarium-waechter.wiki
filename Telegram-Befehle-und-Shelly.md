@@ -1,5 +1,3 @@
-# Telegram-Befehle und Shelly
-
 ## Werte per Befehl abfragen
 
 In der Gruppe einen Befehl schreiben oder antippen – der Bot antwortet mit den

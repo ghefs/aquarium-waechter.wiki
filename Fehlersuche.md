@@ -1,5 +1,3 @@
-# Fehlersuche
-
 Erste Anlaufstelle ist immer das **Protokoll**: *Einstellungen → Add-ons →
 Aquarium-Wächter → Protokoll*. Nach dem Start steht dort je ProfiLux z. B.
 `Inventar: 10 Steckdosen, 6 Sensoren, …`.
