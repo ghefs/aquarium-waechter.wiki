@@ -21,4 +21,4 @@
 - [Fehler melden](https://github.com/ghefs/aquarium-waechter/issues)
 
 ---
-☕ [Projekt unterstützen](https://buymeacoffee.com/gutgeschaltet)
+🍖 [Projekt unterstützen](https://buymeacoffee.com/gutgeschaltet)
