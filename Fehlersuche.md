@@ -26,6 +26,7 @@ Einstellungsseite bei **Sensor-Art** die richtige wählen.
 
 - Steht **„Alarm melden“** für dieses Teil auf an? Der Kasten **„So wird überwacht“** zeigt die aktuelle Regel; 🟢 = Alarm aktiv.
 - **„Alarm erst nach (Dauer)“** abgewartet?
+- Läuft gerade die **Wartung**? (Schalter oben in der Übersicht)
 - Ist überhaupt ein Weg eingerichtet? (Push-Schalter oder `telegram_chat_id`) → Knopf **„Test-Alarm senden“**.
 
 ## Push an die HA-App kommt nicht an

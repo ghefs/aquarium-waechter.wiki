@@ -12,6 +12,7 @@ Diese Meldungen schickt der Wächter **selbst** – dafür muss man in HA nichts
 | ℹ️ **Nachfüllen** | Dosierbehälter unter der Warngrenze (1× täglich) |
 | 🚨 **ProfiLux nicht erreichbar** | 10 min keine Antwort (Option `nicht_erreichbar_nach`) |
 | ℹ️ **Belegung geändert** | Steckdose/Dosierer in GHL Connect umbenannt – Grenzwerte prüfen |
+| ℹ️ **Wartung** / ✅ **Wartung beendet** | Wartungsmodus ein- bzw. ausgeschaltet (Alarme pausiert) |
 
 Wohin: Push an die HA-App und/oder Telegram, siehe [[Benachrichtigungen]].
 

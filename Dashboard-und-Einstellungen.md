@@ -74,3 +74,21 @@ Mit `dashboard: false` ist die Automatik ganz aus.
 ## Bereiche ein- und ausschalten
 
 Ganze Gruppen, die einen nicht interessieren (z. B. Licht), auf der Einstellungsseite unter **Bereiche** ausschalten – sie verschwinden aus HA, und die Abfrage-Runden werden schneller. Details zu den drei Ebenen (Bereich, unbenannte Teile, einzelnes Teil): [[Was wird ausgelesen]].
+
+## Wartung – Alarme pausieren
+
+Wer am Becken arbeitet (Pumpe reinigen, Sonde kalibrieren, Wasserwechsel), will keine
+Alarme bekommen. Dafür gibt es den Schalter **„Wartung“** – oben in der Übersicht und
+auf der Einstellungsseite:
+
+1. Bei Bedarf **„Wartung – Dauer“** einstellen (Standard 30 min, 5–480 min).
+2. **Wartung** einschalten → Meldung „Wartung: Alarme pausiert bis 14:30“.
+3. Fertig – nach Ablauf schaltet sie sich **von selbst** ab („Wartung beendet“). Wer
+   früher fertig ist, schaltet sie einfach aus.
+
+Während der Wartung kommen keine Störungs-, Erinnerungs- und „nicht erreichbar“-Meldungen.
+**Steht eine Störung nach der Wartung noch an, wird sie sofort gemeldet** – z. B. wenn
+man vergessen hat, die Pumpe wieder einzustecken. Der Wächter schaltet dabei am ProfiLux
+nichts; die Futterpause/Wartung des ProfiLux selbst ist davon unabhängig.
+
+In Telegram zeigt `/aq` eine laufende Wartung an.

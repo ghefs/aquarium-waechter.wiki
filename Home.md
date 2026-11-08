@@ -11,6 +11,7 @@ Home Assistant, Überwachung von Pumpen, Sonden, KH-Director und Dosierern – u
 | den Wächter installieren | [[Installation]] |
 | Alarme aufs Handy bekommen | [[Benachrichtigungen]] |
 | festlegen, was überwacht wird | [[Dashboard und Einstellungen]] |
+| Alarme pausieren, während ich am Becken arbeite | [[Wartung|Dashboard und Einstellungen#wartung--alarme-pausieren]] |
 | meine Steckdosenleisten richtig zuordnen | [[Steckdosenleisten]] |
 | wissen, was der Wächter kann und was nicht | [[Was wird ausgelesen]] |
 | wissen, welche Automationen es gibt und welche sinnvoll sind | [[Fertige Automationen]] |

@@ -82,6 +82,8 @@ Automation oder Skript setzen (z. B. nachts andere Grenzen).
 
 | Entität | Wirkung |
 |---|---|
+| `switch.aquarium_waechter_wartung` | Wartung an/aus (Attribute `bis` = „14:30“, `bis_iso`) |
+| `number.aquarium_waechter_wartung_dauer` | Dauer der Wartung in Minuten |
 | `button.aquarium_waechter_telegram_test` | Test-Alarm über alle Wege (Telegram + HA-App) |
 | `button.aquarium_waechter_neu_einlesen` | Inventar und Handys sofort neu einlesen |
 | `button.aquarium_waechter_dashboard_neu` | Dashboard neu erzeugen |
@@ -134,14 +136,31 @@ automation:
         data: { value: 24.5 }
 ```
 
-### Wartungsmodus: Alarm einer Pumpe für 30 Minuten aus
+### Wartung automatisch beim Wasserwechsel
 
-Praktisch beim Reinigen der Rückförderpumpe – als Skript, z. B. auf einen Knopf im Dashboard legen:
+Die eingebaute [Wartung](Dashboard-und-Einstellungen#wartung--alarme-pausieren) lässt sich
+auch per Automation starten – z. B. über einen Zigbee-Taster am Becken:
+
+```yaml
+automation:
+  - alias: Aquarium – Taster startet Wartung
+    triggers:
+      - trigger: state
+        entity_id: event.taster_aquarium        # anpassen
+    actions:
+      - action: number.set_value
+        target: { entity_id: number.aquarium_waechter_wartung_dauer }
+        data: { value: 45 }
+      - action: switch.turn_on
+        target: { entity_id: switch.aquarium_waechter_wartung }
+```
+
+Nur **eine** Pumpe stumm schalten, alles andere weiter überwachen:
 
 ```yaml
 script:
-  aquarium_wartung_rueckfoerderpumpe:
-    alias: Aquarium – Wartung Rückförderpumpe (30 min)
+  aquarium_rueckfoerderpumpe_stumm:
+    alias: Aquarium – Rückförderpumpe 30 min nicht überwachen
     sequence:
       - action: switch.turn_off
         target: { entity_id: switch.riff_switch_4_ueberwachen }
