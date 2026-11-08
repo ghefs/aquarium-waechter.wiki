@@ -1,0 +1,1 @@
+☕ Der Wächter ist kostenlos – und soll es bleiben. Hilft er dir? [Spendier mir einen Kaffee](https://buymeacoffee.com/gutgeschaltet) · ⭐ [auf GitHub](https://github.com/ghefs/aquarium-waechter) · Nutzung auf eigene Gefahr, MIT-Lizenz.

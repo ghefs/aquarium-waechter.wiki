@@ -1,1 +1,35 @@
-Welcome to the aquarium-waechter wiki!
+# Aquarium-Wächter – Wiki
+
+### 🐠 Bring dein Aquarium auf das nächste Level.
+
+Der Aquarium-Wächter ist ein Home-Assistant-Add-on für **GHL ProfiLux 4**: alle Werte in
+Home Assistant, Überwachung von Pumpen, Sonden, KH-Director und Dosierern – und ein
+**Alarm aufs Handy, der auch nachts im Stumm-Modus klingelt**.
+
+## Los geht's
+
+| Ich will … | Seite |
+|---|---|
+| den Wächter installieren | [[Installation]] |
+| Alarme aufs Handy bekommen | [[Benachrichtigungen]] |
+| festlegen, was überwacht wird | [[Dashboard und Einstellungen]] |
+| meine Steckdosenleisten richtig zuordnen | [[Steckdosenleisten]] |
+| wissen, was der Wächter kann und was nicht | [[Was wird ausgelesen]] |
+| **eigene Automationen, Karten und Skripte bauen** | [[Entitäten und Automationen]] |
+| alle Optionen des Add-ons nachschlagen | [[Add-on-Optionen]] |
+| Werte per Telegram-Befehl abfragen, Shellys überwachen | [[Telegram-Befehle und Shelly]] |
+| ein Problem lösen | [[Fehlersuche]] |
+
+## In 5 Minuten zum ersten Alarm
+
+1. In GHL Connect die **GHL-API** einschalten (*System → GHL API*, „Nur lesen“).
+2. In Home Assistant **Mosquitto broker** installieren und MQTT einrichten.
+3. Repository hinzufügen, **Aquarium-Wächter** installieren, ProfiLux (Name + IP) eintragen, starten.
+4. Dashboard **Aquarium** → Einstellungsseite → **Alarm aufs Handy** → eigenes Handy einschalten.
+5. **„Test-Alarm senden“** drücken. 📱
+
+Ausführlich: [[Installation]].
+
+> **Kein offizielles Produkt von GHL.** Unabhängiges Open-Source-Projekt. Ausgänge
+> werden nur gelesen, niemals geschaltet. Nutzung auf eigene Gefahr – der Wächter ist
+> eine zusätzliche Überwachung und **kein Ersatz** für Schutzeinrichtungen am Becken.
