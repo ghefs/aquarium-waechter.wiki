@@ -3,7 +3,7 @@ Zwei Wege, beliebig kombinierbar:
 | | Push an die HA-App | Telegram |
 |---|---|---|
 | Einrichtung | 1 Schalter | Bot, Token, Chat-ID |
-| Klingelt bei Stumm/Nicht stören | **ja** (kritische Benachrichtigung) | nein |
+| Klingelt bei Stummschaltung / „Nicht stören“ | **ja** (kritische Benachrichtigung) | nein |
 | Kommt, wenn HA hängt | nein | **ja** (direkt vom Add-on) |
 | Mehrere Leute | je Handy ein Schalter | Gruppe |
 
@@ -28,14 +28,14 @@ haben aber Vorrang.
 |---|---|
 | Störung, Erinnerung, ProfiLux nicht erreichbar | **kritisch** – klingelt auch bei Stumm-Schalter / „Nicht stören“ |
 | Wieder OK | normal |
-| Nachfüllen, Belegung geändert | leise |
+| Nachfüllen, Belegung geändert, Wartung | leise |
 
 **iPhone:** Kritische Hinweise einmal erlauben – *Einstellungen → Home Assistant →
 Mitteilungen → Kritische Hinweise*.
 **Android:** Der Alarm kommt über den Kanal „alarm_stream“ (klingt wie ein Wecker); in den
 App-Benachrichtigungen ggf. „Nicht stören ignorieren“ erlauben.
 
-Hinweis: Die Push-Meldung geht über Home Assistant (und die Cloud-Dienste von Apple/
+Hinweis: Die Push-Meldung geht über Home Assistant (und die Cloud-Dienste von Apple bzw.
 Google). Hängt HA selbst, kommt sie nicht – Telegram schickt das Add-on dagegen direkt.
 
 ## Telegram
@@ -74,7 +74,7 @@ Den Token liest das Add-on aus der Telegram-Integration – er muss nur dort gep
 werden. Ohne Integration: Token unter `telegram_token` eintragen.
 Testen mit dem Knopf **„Test-Alarm senden“**.
 
-Meldungen beginnen mit dem Gerätenamen, z. B. `🚨 Riff · STÖRUNG: Rückförderpumpe`.
+Meldungen beginnen mit dem Gerätenamen, z. B. `🚨 Riff · STÖRUNG: Steckdose 2.1 · Rückförderpumpe`.
 
 ### Welche Meldungen kommen?
 
@@ -86,5 +86,6 @@ Meldungen beginnen mit dem Gerätenamen, z. B. `🚨 Riff · STÖRUNG: Rückför
 | `ℹ️ Riff · Nachfüllen: Calcium` | Dosierbehälter unter der Warngrenze (Erinnerung täglich) | leise |
 | `🚨 Riff · ProfiLux nicht erreichbar` | 10 min keine Antwort (einstellbar) | ja |
 | `ℹ️ Riff · Belegung geändert` | Steckdose/Dosierer in GHL Connect umbenannt | leise |
+| `ℹ️ Wartung` / `✅ Wartung beendet` | Wartungsmodus ein- bzw. ausgeschaltet | leise / ja |
 
 Eigene Reaktionen auf Störungen (Lampe, Sirene, Ansage): [[Entitäten und Automationen]] → Sammelstörung.

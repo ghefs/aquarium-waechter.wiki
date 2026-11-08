@@ -10,18 +10,18 @@ Alles mit **Lesezugriff** – der Wächter schaltet nie etwas.
 | Dosierer (bis 32) | Füllstand in ml und % | „Nachfüllen“ unter X ml (1× täglich) | Dosiermengen/-zeiten nicht |
 | KH-Director | KH-Wert, Sollwert, Zeit der letzten Messung | keine Messung seit X h; Leck- und Messbereichsalarm¹ | |
 | ION-Director | 5 Messwerte mit Sollwert | unter/über Grenze | Ohne Testgerät entwickelt – Namen der Werte (Ca, Mg …) liefert die API nicht |
-| Licht (bis 32 Kanäle) | aktuelle Helligkeit in % | – (ändert sich über den Tag) | Tageskurven, Lichtszenen nicht |
-| **Nicht verfügbar** | Steckdosenleisten-Zuordnung (PAB-Geräte), Timer-Schaltzeiten, Pumpen-/Strömungsmodi, Fütterungspause/Wartung (Zustand), die Alarmliste des ProfiLux, Firmware/Uhrzeit bei älterer Firmware | | Gibt die GHL-API nicht her |
+| Licht (bis 32 Kanäle) | aktuelle Helligkeit in % | – (ändert sich über den Tag) | Tageskurven, Lichtszenen nicht. Kanäle ohne Lichtkurve werden nicht angelegt¹ |
+| **Nicht verfügbar** | Steckdosenleisten-Zuordnung (PAB-Geräte), Timer-Schaltzeiten, Pumpen-/Strömungsmodi, Futterpause/Wartung des ProfiLux (Zustand), die Alarmliste des ProfiLux, Firmware/Uhrzeit bei älterer Firmware | | Gibt die GHL-API nicht her |
 
-¹ Erst ab ProfiLux-Firmware **7.52** (dann enthält das Messprotokoll Statusbits).
-Mit älterer Firmware fehlen nur diese Zusatzalarme, alles andere geht.
+¹ Erst ab ProfiLux-Firmware **7.52** (dann liefert die API Statusbits und Lichtkurven).
+Mit älterer Firmware fehlen nur diese Zusätze, alles andere geht.
 
 Feinsteuerung auf drei Ebenen:
 
 | Ebene | Wo | Beispiel |
 |---|---|---|
 | Ganzer Bereich | Dashboard → Einstellungsseite → **Bereiche** (Standard: alle an; Vorgabe auch per Add-on-Konfiguration `steckdosen`, `sensoren`, `niveau`, `durchfluss`, `dosierer`, `kh_director`, `ion_director`, `licht`) | Licht interessiert nicht → „Licht (Helligkeit)“ aus |
-| Unbenannte mitnehmen | Add-on-Konfiguration `unbenannte_abfragen: true` | Kunde hat Steckdosen in GHL nicht benannt |
+| Unbenannte mitnehmen | Add-on-Konfiguration `unbenannte_abfragen: true` | Steckdosen sind in GHL Connect nicht benannt |
 | Einzelnes Teil | Einstellungsseite: Schalter **„Auslesen“** | Ungenutzten Dosierer ausblenden |
 
 Standardmäßig wird ausgelesen, was in GHL Connect **einen Namen hat**; leere Plätze

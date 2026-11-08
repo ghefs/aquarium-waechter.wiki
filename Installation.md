@@ -7,7 +7,7 @@
 4. Für die Alarme: die **Home-Assistant-App** auf dem Handy und/oder ein Telegram-Bot.
 
 > Die GHL-API (TCP-Port 10002) bedient **nur einen Client gleichzeitig**. Alte
-> `tcp`-Sensoren, Node-RED-Flows o. ä., die denselben ProfiLux abfragen, müssen weg –
+> `tcp`-Sensoren, Node-RED-Flows o. Ä., die denselben ProfiLux abfragen, müssen weg –
 > sonst gibt es sporadische Lesefehler.
 
 # MQTT einrichten – wozu und wie

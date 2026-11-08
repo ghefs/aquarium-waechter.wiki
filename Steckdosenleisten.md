@@ -13,7 +13,7 @@ Dashboard → Einstellungsseite → **Steckdosenleisten** → **Leiste 1**, **Le
 
 **Leiste 1** bekommt die ersten Steckdosen, **Leiste 2** die nächsten usw. – in der
 Reihenfolge der Steckdosennummern in GHL Connect (meist zuerst die STDL-Leisten am
-S-Anschluss, dann die PAB-Leisten). Darunter zeigt das Dashboard das Ergebnis, z. B.
+S-Anschluss, dann die PAB-Leisten). Darunter zeigt das Dashboard das Ergebnis, z. B.:
 
 > Steckdose 1–4: STDL4-4 (ohne Strommessung) · Steckdose 5–10: Powerbar 6E-PAB
 

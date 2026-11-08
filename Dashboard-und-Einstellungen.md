@@ -2,8 +2,8 @@ Das Add-on erzeugt das Dashboard **Aquarium** mit zwei Seiten je ProfiLux:
 
 | Seite | Inhalt |
 |---|---|
-| **Übersicht** | Verbindung, Sammelstörung, aktuelle Störungen, Messwerte als Kacheln, Verlaufsdiagramme, Steckdosen je Leiste, Dosierbehälter, „So wird überwacht“ |
-| **Einstellungen** (Regler-Symbol) | Kurz erklärt, Steckdosenleisten, Bereiche, je Teil Auslesen/Alarm/Grenzwerte, Alarm aufs Handy, Knöpfe |
+| **Übersicht** | Verbindung, Sammelstörung, Wartung, aktuelle Störungen, Messwerte als Kacheln, Verlaufsdiagramme, Steckdosen je Leiste, Dosierbehälter, „So wird überwacht“ |
+| **Einstellungen** (Regler-Symbol) | Kurz erklärt, Steckdosenleisten, Bereiche, je Teil Auslesen/Alarm/Grenzwerte, Wartung, Alarm aufs Handy, Knöpfe |
 
 ## Namen und Kürzel
 
@@ -53,7 +53,7 @@ in GHL Connect ein Name geändert, z. B. Dosierer 4 „Kalium“ → „Magnesiu
 
 - Name in HA ändert sich mit, Entitäts-ID, Verlauf und Dashboard bleiben
 - Die Einstellungen (z. B. „Nachfüllen melden unter 500 ml“) bleiben – der Wächter **meldet die
-  Änderung per Telegram** („Belegung geändert: Dosierer 4: Kalium → Magnesium – Überwachung
+  Änderung** („Belegung geändert: Dosierer 4: Kalium → Magnesium – Überwachung
   bleibt an, bitte prüfen“)
 - Eine laufende Störung zu diesem Steckplatz wird zurückgesetzt
 
@@ -73,7 +73,7 @@ Mit `dashboard: false` ist die Automatik ganz aus.
 
 ## Bereiche ein- und ausschalten
 
-Ganze Gruppen, die einen nicht interessieren (z. B. Licht), auf der Einstellungsseite unter **Bereiche** ausschalten – sie verschwinden aus HA, und die Abfrage-Runden werden schneller. Details zu den drei Ebenen (Bereich, unbenannte Teile, einzelnes Teil): [[Was wird ausgelesen]].
+Ganze Gruppen, die einen nicht interessieren (z. B. Licht), auf der Einstellungsseite unter **Bereiche** ausschalten – sie verschwinden aus HA, und die Abfragerunden werden schneller. Details zu den drei Ebenen (Bereich, unbenannte Teile, einzelnes Teil): [[Was wird ausgelesen]].
 
 ## Wartung – Alarme pausieren
 

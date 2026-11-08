@@ -58,7 +58,7 @@ Entität, Verlauf und Einstellungen.
 | `binary_sensor.aquarium_waechter_sammelstoerung` | dasselbe über **alle** ProfiLux | `anzahl`, `stoerungen`, `text` |
 
 Faustregel: Für Alarme die **Sammelstörung** nehmen – sie berücksichtigt Verzögerung
-und „Alarm aus“. Die Einzel-Störungen eignen sich für Anzeigen (z. B. rote Kachel).
+und „Alarm aus“. Die Einzelstörungen eignen sich für Anzeigen (z. B. rote Kachel).
 
 ## Einstellungen – auch per Automation änderbar
 
@@ -136,7 +136,7 @@ automation:
         data: { value: 24.5 }
 ```
 
-### Wartung automatisch beim Wasserwechsel
+### Wartung per Taster starten
 
 Die eingebaute [Wartung](Dashboard-und-Einstellungen#wartung--alarme-pausieren) lässt sich
 auch per Automation starten – z. B. über einen Zigbee-Taster am Becken:
@@ -155,7 +155,7 @@ automation:
         target: { entity_id: switch.aquarium_waechter_wartung }
 ```
 
-Nur **eine** Pumpe stumm schalten, alles andere weiter überwachen:
+Nur **eine** Pumpe stummschalten, alles andere weiter überwachen:
 
 ```yaml
 script:
