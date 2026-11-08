@@ -73,7 +73,12 @@ Mit `dashboard: false` ist die Automatik ganz aus.
 
 ## Bereiche ein- und ausschalten
 
-Ganze Gruppen, die einen nicht interessieren (z. B. Licht), auf der Einstellungsseite unter **Bereiche** ausschalten – sie verschwinden aus HA, und die Abfragerunden werden schneller. Details zu den drei Ebenen (Bereich, unbenannte Teile, einzelnes Teil): [[Was wird ausgelesen]].
+Ganze Gruppen, die einen nicht interessieren (z. B. Licht), auf der Einstellungsseite unter **Bereiche** ausschalten – sie verschwinden aus HA, und die Abfragerunden werden schneller.
+
+> ⏳ Nach dem Umschalten liest das Add-on den ProfiLux neu ein. Das kann **1–3 Minuten** dauern
+> (je nach Ausstattung) – erst danach ist das Dashboard aktuell. Seite dann einmal neu laden.
+
+Details zu den drei Ebenen (Bereich, unbenannte Teile, einzelnes Teil): [[Was wird ausgelesen]].
 
 ## Wartung – Alarme pausieren
 
