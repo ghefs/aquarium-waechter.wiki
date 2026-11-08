@@ -2,7 +2,7 @@ Welche Automationen gibt es, was tun sie – und welche sollte man anlegen?
 
 ## Im Add-on eingebaut (keine Automation nötig)
 
-Diese Meldungen schickt der Wächter **selbst** – dafür muss man in HA nichts anlegen:
+Diese Meldungen schickt das Add-on **selbst** – dafür muss man in HA nichts anlegen:
 
 | Meldung | Wann |
 |---|---|
@@ -31,8 +31,8 @@ Details und Einrichtung: [[Telegram-Befehle und Shelly]].
 
 ## Empfohlen: Sicherheitsnetz „Überwachung blind“
 
-Der Wächter meldet selbst, wenn der ProfiLux nicht antwortet. Was er **nicht** melden
-kann: dass er selbst gestoppt oder abgestürzt ist. Dafür diese Automation in HA – sie
+Das Add-on meldet selbst, wenn der ProfiLux nicht antwortet. Was es **nicht** melden
+kann: dass es selbst gestoppt oder abgestürzt ist. Dafür diese Automation in HA – sie
 greift, wenn 10 Minuten keine Daten kommen, egal warum:
 
 ```yaml
@@ -40,7 +40,7 @@ automation:
   - id: aquarium_ueberwachung_blind
     alias: "Aquarium: Überwachung blind"
     description: >-
-      Sicherheitsnetz für den Wächter: Kommen 10 Minuten keine ProfiLux-Daten
+      Sicherheitsnetz für das Add-on: Kommen 10 Minuten keine ProfiLux-Daten
       (ProfiLux weg ODER Add-on gestoppt/abgestürzt), dringende Meldung.
     mode: single
     triggers:

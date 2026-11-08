@@ -19,7 +19,7 @@ an/aus und keinen sinnlosen Strom-Alarm.
 
 ## Sensor zeigt falsche Einheit / „Unbekannt“
 
-Die GHL-API verrät die Sensor-Art nicht, der Wächter schätzt sie aus dem Namen. Auf der
+Die GHL-API verrät die Sensor-Art nicht, das Add-on schätzt sie aus dem Namen. Auf der
 Einstellungsseite bei **Sensor-Art** die richtige wählen.
 
 ## Kein Alarm, obwohl der Wert daneben liegt
@@ -40,11 +40,11 @@ Einstellungsseite bei **Sensor-Art** die richtige wählen.
 ## Telegram kommt nicht mehr an
 
 - Wurde die Gruppe zur **Supergruppe**? Dann hat sie eine neue ID (`-100…`) → in `telegram_chat_id` eintragen. Siehe [[Benachrichtigungen]].
-- Token geändert? Der Wächter liest ihn aus der Telegram-Integration in HA.
+- Token geändert? Das Add-on liest ihn aus der Telegram-Integration in HA.
 
 ## Dashboard ändert sich nicht mehr
 
-Das Dashboard wurde von Hand geändert – dann überschreibt der Wächter es absichtlich
+Das Dashboard wurde von Hand geändert – dann überschreibt das Add-on es absichtlich
 nicht mehr. Knopf **„Dashboard neu erzeugen“** stellt den Originalzustand her
 (Handänderungen gehen verloren). Eigene Anpassungen besser in einem eigenen Dashboard.
 

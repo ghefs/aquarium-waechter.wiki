@@ -1,5 +1,5 @@
-Der Wächter fragt beim Start ab, was der ProfiLux hat, und legt nur das an.
-Alles mit **Lesezugriff** – der Wächter schaltet nie etwas.
+Das Add-on fragt beim Start ab, was der ProfiLux hat, und legt nur das an.
+Alles mit **Lesezugriff** – das Add-on schaltet nie etwas.
 
 | Bereich | Was in HA erscheint | Alarm möglich | Lücken / Hinweise |
 |---|---|---|---|

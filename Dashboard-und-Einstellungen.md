@@ -52,7 +52,7 @@ Entitäten hängen am **Steckplatz** (Dosierer 4, Steckdose 7 …), nicht am Nam
 in GHL Connect ein Name geändert, z. B. Dosierer 4 „Kalium“ → „Magnesium“:
 
 - Name in HA ändert sich mit, Entitäts-ID, Verlauf und Dashboard bleiben
-- Die Einstellungen (z. B. „Nachfüllen melden unter 500 ml“) bleiben – der Wächter **meldet die
+- Die Einstellungen (z. B. „Nachfüllen melden unter 500 ml“) bleiben – das Add-on **meldet die
   Änderung** („Belegung geändert: Dosierer 4: Kalium → Magnesium – Überwachung
   bleibt an, bitte prüfen“)
 - Eine laufende Störung zu diesem Steckplatz wird zurückgesetzt
@@ -88,7 +88,7 @@ auf der Einstellungsseite:
 
 Während der Wartung kommen keine Störungs-, Erinnerungs- und „nicht erreichbar“-Meldungen.
 **Steht eine Störung nach der Wartung noch an, wird sie sofort gemeldet** – z. B. wenn
-man vergessen hat, die Pumpe wieder einzustecken. Der Wächter schaltet dabei am ProfiLux
+man vergessen hat, die Pumpe wieder einzustecken. Das Add-on schaltet dabei am ProfiLux
 nichts; die Futterpause/Wartung des ProfiLux selbst ist davon unabhängig.
 
 In Telegram zeigt `/aq` eine laufende Wartung an.

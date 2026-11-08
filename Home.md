@@ -1,19 +1,19 @@
 ### 🐠 Bring dein Aquarium auf das nächste Level.
 
-Der Aquarium-Wächter ist ein Home-Assistant-Add-on für **GHL ProfiLux 4**: alle Werte in
-Home Assistant, Überwachung von Pumpen, Sonden, KH-Director und Dosierern – und ein
+Der Aquarium-Wächter **verbindet GHL ProfiLux 4 in wenigen Minuten mit Home Assistant** –
+ohne YAML und ohne eigene Sensoren: alle Werte automatisch in HA, Überwachung von Pumpen, Sonden, KH-Director und Dosierern – und ein
 **Alarm aufs Handy, der auch nachts im Stumm-Modus klingelt**.
 
 ## Los geht's
 
 | Ich will … | Seite |
 |---|---|
-| den Wächter installieren | [[Installation]] |
+| das Add-on installieren | [[Installation]] |
 | Alarme aufs Handy bekommen | [[Benachrichtigungen]] |
 | festlegen, was überwacht wird | [[Dashboard und Einstellungen]] |
 | Alarme pausieren, während ich am Becken arbeite | [Wartung](Dashboard-und-Einstellungen#wartung--alarme-pausieren) |
 | meine Steckdosenleisten richtig zuordnen | [[Steckdosenleisten]] |
-| wissen, was der Wächter kann und was nicht | [[Was wird ausgelesen]] |
+| wissen, was das Add-on kann und was nicht | [[Was wird ausgelesen]] |
 | wissen, welche Automationen es gibt und welche sinnvoll sind | [[Fertige Automationen]] |
 | **eigene Automationen, Karten und Skripte bauen** | [[Entitäten und Automationen]] |
 | alle Optionen des Add-ons nachschlagen | [[Add-on-Optionen]] |
@@ -31,5 +31,5 @@ Home Assistant, Überwachung von Pumpen, Sonden, KH-Director und Dosierern – u
 Ausführlich: [[Installation]].
 
 > **Kein offizielles Produkt von GHL.** Unabhängiges Open-Source-Projekt. Ausgänge
-> werden nur gelesen, niemals geschaltet. Nutzung auf eigene Gefahr – der Wächter ist
+> werden nur gelesen, niemals geschaltet. Nutzung auf eigene Gefahr – das Add-on ist
 > eine zusätzliche Überwachung und **kein Ersatz** für Schutzeinrichtungen am Becken.

@@ -1,4 +1,4 @@
-Alles, was der Wächter liest und einstellt, sind **ganz normale Entitäten in Home
+Alles, was das Add-on liest und einstellt, sind **ganz normale Entitäten in Home
 Assistant**. Damit kann man eigene Automationen, Dashboard-Karten, Skripte und
 Sprachansagen bauen. Diese Seite listet alle Bausteine.
 
