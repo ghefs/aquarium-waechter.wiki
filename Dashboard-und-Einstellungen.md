@@ -81,6 +81,17 @@ Standard 3, 0 = aus) reicht.
 Neue Entitäten je Dosierer: `…_verbrauch` (ml/Tag), `…_tage` (reicht noch), ab 7.52
 `…_letzte` (Zeitpunkt) und `…_dosiert` (ml).
 
+## Gesamtleistung und Energie
+
+Je ProfiLux gibt es `sensor.<gerät>_gesamt_leistung` (W) und `sensor.<gerät>_gesamt_energie`
+(kWh). Die Energie lässt sich unter *Einstellungen → Dashboards → Energie → Einzelne Geräte*
+ins **Energie-Dashboard** von Home Assistant aufnehmen.
+
+Es ist eine **Näherung**: Die Leisten liefern nur den Strom (A), nicht Spannung und
+Leistungsfaktor. Gerechnet wird Summe der Ströme × **Netzspannung** (Einstellungsseite →
+Steckdosenleisten, Standard 230 V, in Nordamerika 120 V) plus die Watt der übernommenen
+Steckdosen aus Home Assistant. Steckdosen **ohne Strommessung** (z. B. STDL4-4) zählen nicht mit.
+
 ## Wochenbericht
 
 Einmal pro Woche gegen 18 Uhr kommt eine Zusammenfassung über die gleichen Wege wie die

@@ -8,6 +8,10 @@ ohne YAML und ohne eigene Sensoren: alle Werte automatisch in HA, Überwachung v
 jeden Tag. Solange das so ist, wird es weiterentwickelt und gepflegt – mit Updates,
 Fehlerkorrekturen und Anpassungen an neue Firmware.
 
+> 🌍 **English · Français · Español · Italiano:** Das Add-on spricht fünf Sprachen – Dashboard,
+> Entitäten und Alarme folgen automatisch der Sprache von Home Assistant
+> ([Option `sprache`](Add-on-Optionen)). English guide: [README](https://github.com/ghefs/aquarium-waechter/blob/main/README.en.md).
+
 ## Los geht's
 
 | Ich will … | Seite |

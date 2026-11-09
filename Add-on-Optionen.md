@@ -18,7 +18,8 @@ Konfigurationsoptionen anzeigen“**; alles auf einmal geht über *⋮ → Als Y
 | `nicht_erreichbar_nach` | `600` | Alarm „ProfiLux nicht erreichbar“ nach … Sekunden |
 | `rescan` | `3600` | Inventar (Namen, neue Teile) neu einlesen alle … Sekunden |
 | `dashboard` | `true` | Dashboard „Aquarium“ automatisch erzeugen |
-| `start_meldung` | `false` | Meldung „Wächter gestartet“ bei jedem Start |
+| `start_meldung` | `false` | Meldung „Add-on gestartet“ bei jedem Start |
+| `sprache` | `auto` | Sprache von Dashboard, Entitäten und Meldungen: `auto` (wie Home Assistant, nicht unterstützte Sprachen → Englisch), `de`, `en`, `fr`, `es`, `it` |
 | `debug` | `false` | Ausführliches Protokoll |
 
 ## Je ProfiLux (`geraete`)
