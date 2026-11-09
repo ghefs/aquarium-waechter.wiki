@@ -52,8 +52,12 @@ Die Befehle laufen über Home Assistant – die Alarme dagegen kommen direkt vom
 
 ## Shelly-Steckdosen
 
-Geräte an Shelly-Steckdosen (Plug S, Plus Plug, Pro …) überwacht nicht das Add-on,
-sondern Home Assistant selbst – mit dem Blueprint
+**Ab Version 4.4.0 einfacher:** Einstellungsseite → **Steckdosen aus Home Assistant** →
+Steckdose einschalten. Sie steht dann im Dashboard und wird wie eine ProfiLux-Steckdose
+überwacht – siehe [[Dashboard und Einstellungen|Dashboard-und-Einstellungen#steckdosen-aus-home-assistant-shelly-plug-s-]].
+
+Der Blueprint bleibt für Sonderfälle (eigenes Benachrichtigungsziel je Gerät): Geräte an
+Shelly-Steckdosen (Plug S, Plus Plug, Pro …) überwacht dann Home Assistant selbst – mit dem Blueprint
 `blueprints/automation/aquarium_waechter/shelly_geraet_ueberwachen.yaml`
 (Leistung zu gering/zu hoch, Shelly offline). Je Gerät eine Automation anlegen und
 wählen, welcher Leistungssensor, welche Grenzen und welches Benachrichtigungsziel.

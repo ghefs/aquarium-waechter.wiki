@@ -21,26 +21,30 @@ Die Zahlen entsprechen der Zählung in GHL Connect (ab 1).
 
 ## Überwachung einstellen
 
-Auf der Einstellungsseite des Dashboards steht über jedem Block der Kasten **„So wird
-überwacht“** – je Teil ein Satz, der die aktuelle Regel zusammenfasst, z. B.:
+Auf der Einstellungsseite hat jeder Block (Leiste, Messwerte, Dosierer …) eine Karte mit den
+Einstellungen und darunter den Kasten **„So wird überwacht“** – je Teil ein Satz, der die
+aktuelle Regel zusammenfasst, z. B.:
 
 > Alarm, wenn die Steckdose AN ist, aber weniger als 0,25 A fließen (Gerät läuft
 > nicht), wenn das länger als 2 min anhält.
 
-Darunter die Einstellungen:
+Die Einstellungen (im Dashboard kurz beschriftet, in HA mit ausführlichem Namen):
 
-| Einstellung | Bedeutung |
+| Im Dashboard | Bedeutung |
 |---|---|
-| **Auslesen** | Wert wird gelesen und in HA angezeigt (aus = Teil verschwindet aus HA) |
+| **Name des Teils** (👁-Schalter) | Auslesen: Wert wird gelesen und in HA angezeigt (aus = Teil verschwindet aus HA) |
 | **Alarm melden** | Nur wenn an, wird gemeldet (Push an die HA-App und/oder Telegram) |
-| **Alarm, wenn AN und Strom unter** | Steckdosen: Pumpe steht → Strom fällt. Wert etwas unter dem normalen Strom wählen |
-| **Alarm, wenn Strom über (0 = aus)** | Steckdosen: z. B. blockierte Pumpe |
-| **Alarm, wenn Wert unter / über** | Messwerte: zulässiger Bereich |
-| **Nachfüllen melden unter** | Dosierer, in ml |
-| **Alarm, wenn keine Messung seit** | KH-Director (Standard: an, 7 h – er misst typischerweise alle 4–5 h) |
-| **Alarm, wenn Sensor meldet** | Niveau: 0 oder 1 |
-| **Alarm erst nach (Dauer)** | So lange muss die Störung anstehen – kurze Ausreißer lösen nichts aus |
-| **Sensor-Art (für Einheit)** | Temperatur, pH, Leitwert … – bestimmt Einheit und Zusatzwerte (Salinität, Dichte) |
+| **Min. Strom (wenn an)** | Steckdosen: Pumpe steht → Strom fällt. Wert etwas unter dem normalen Strom wählen |
+| **Max. Strom (0 = aus)** | Steckdosen: z. B. blockierte Pumpe |
+| **Minimum / Maximum** | Messwerte: zulässiger Bereich |
+| **Nachfüllen unter** | Dosierer, in ml |
+| **… oder Vorrat unter** | Dosierer, in Tagen (siehe unten) |
+| **Keine Messung seit** | KH-Director (Standard: an, 7 h – er misst typischerweise alle 4–5 h) |
+| **Alarm bei** | Niveau: 0 oder 1 |
+| **Erst nach (Dauer)** | So lange muss die Störung anstehen – kurze Ausreißer lösen nichts aus |
+| **Sensor-Art** | Temperatur, pH, Leitwert … – bestimmt Einheit und Zusatzwerte (Salinität, Dichte) |
+
+Leisten **ohne Strommessung** und Licht sind nur Anzeige – dort steht je Teil nur der Schalter zum Auslesen.
 
 Auf der Übersichtsseite listet **„So wird überwacht“** alle überwachten Punkte mit
 Regel und aktuellem Zustand. Die Einstellungen speichert das Add-on selbst; sie
@@ -59,6 +63,49 @@ in GHL Connect ein Name geändert, z. B. Dosierer 4 „Kalium“ → „Magnesiu
 
 Nachfüllen eines Behälters braucht nichts weiter: Steigt der Füllstand über die
 Grenze, kommt „Wieder OK“.
+
+## Dosierbehälter: „reicht noch … Tage“
+
+Das Add-on rechnet je Behälter den **Verbrauch pro Tag** aus und daraus, **wie lange der
+Vorrat noch reicht**. „Nachfüllen“ kommt, wenn weniger als *Nachfüllen unter* (ml) im
+Behälter ist **oder** der Vorrat nur noch für weniger als *… oder Vorrat unter* (Tage,
+Standard 3, 0 = aus) reicht.
+
+- Ohne Dosierprotokoll (Firmware unter 7.52) wird der Verbrauch aus dem Füllstandsverlauf
+  berechnet – die ersten Werte kommen nach etwa **einem Tag**. Nachfüllen wird erkannt.
+- Ab Firmware 7.52 liest das Add-on das **Dosierprotokoll** des ProfiLux: letzte Dosierung
+  (Zeit und ml) und Verbrauch der letzten 7 Tage – genauer und auch für Behälter ohne
+  eingetragene Größe.
+- Dafür muss im ProfiLux die **Behältergröße** eingetragen sein (sonst gibt es keinen Füllstand).
+
+Neue Entitäten je Dosierer: `…_verbrauch` (ml/Tag), `…_tage` (reicht noch), ab 7.52
+`…_letzte` (Zeitpunkt) und `…_dosiert` (ml).
+
+## Wochenbericht
+
+Einmal pro Woche gegen 18 Uhr kommt eine Zusammenfassung über die gleichen Wege wie die
+Alarme (leise): **Mittel, Minimum und Maximum** jedes Messwerts (aus der Statistik von Home
+Assistant), Verbrauch und Vorrat der Dosierbehälter und die **Störungen der Woche**.
+Wochentag oder „Aus“: Einstellungsseite → **Wochenbericht**. Ausprobieren: Knopf
+**„Wochenbericht jetzt senden“**.
+
+## Steckdosen aus Home Assistant (Shelly Plug S …)
+
+Eine weitere Pumpe, externes Licht oder ein Kühler hängt nicht am ProfiLux, sondern an einer
+**Shelly Plug S** oder einer anderen Steckdose mit **Leistungsmessung** in Home Assistant?
+
+1. Einstellungsseite → **Steckdosen aus Home Assistant** → Steckdose einschalten
+   (mehrere ProfiLux: auswählen, zu welchem Aquarium sie gehört).
+2. Sie erscheint in der Übersicht (Zustand und Leistung) und auf der Einstellungsseite unter
+   **Steckdosen aus HA – Alarm**: *Alarm melden*, *Min. Leistung (wenn an)* in W,
+   *Max. Leistung*, *Erst nach (Dauer)*.
+
+Alarm kommt, wenn die Steckdose AN ist, aber zu wenig (oder zu viel) Leistung zieht – und
+wenn sie in Home Assistant **nicht erreichbar** ist. Wartung und Sammelstörung gelten auch
+hier. Das Add-on **schaltet die Steckdose nicht**.
+
+Gefunden werden Geräte mit Schalter und passendem Leistungssensor (z. B. `switch.pumpe` +
+`sensor.pumpe_leistung`). Neue Steckdose eingerichtet? → **„Geräte neu einlesen“**.
 
 ## Dashboard
 
