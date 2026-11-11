@@ -12,6 +12,8 @@ Fehlerkorrekturen und Anpassungen an neue Firmware.
 > Entitäten und Alarme folgen automatisch der Sprache von Home Assistant
 > ([Option `sprache`](Add-on-Optionen)). English guide: [README](https://github.com/ghefs/aquarium-waechter/blob/main/README.en.md).
 
+![Übersicht](https://raw.githubusercontent.com/ghefs/aquarium-waechter/main/images/dashboard.png)
+
 ## Los geht's
 
 | Ich will … | Seite |

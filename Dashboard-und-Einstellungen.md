@@ -5,6 +5,12 @@ Das Add-on erzeugt das Dashboard **Aquarium** mit zwei Seiten je ProfiLux:
 | **Übersicht** | Verbindung, Sammelstörung, Wartung, aktuelle Störungen, Messwerte als Kacheln, Verlaufsdiagramme, Steckdosen je Leiste, Dosierbehälter, „So wird überwacht“ |
 | **Einstellungen** (Regler-Symbol) | Kurz erklärt, Steckdosenleisten, Bereiche, je Teil Auslesen/Alarm/Grenzwerte, Wartung, Alarm aufs Handy, Knöpfe |
 
+![Übersicht](https://raw.githubusercontent.com/ghefs/aquarium-waechter/main/images/dashboard.png)
+
+![Dosierbehälter und „So wird überwacht“](https://raw.githubusercontent.com/ghefs/aquarium-waechter/main/images/dosierer.png)
+
+![Einstellungsseite](https://raw.githubusercontent.com/ghefs/aquarium-waechter/main/images/einstellungen.png)
+
 ## Namen und Kürzel
 
 Jeder Name beginnt mit einem Kürzel, damit man immer weiß, was gemeint ist:
